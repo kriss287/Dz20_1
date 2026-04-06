@@ -1,0 +1,97 @@
+
+body {
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Заголовок */
+.title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 36px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Підзаголовки */
+.subtitle {
+    color: #555;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+/* Текст */
+.text {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Карточки */
+p {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 12px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Лінія */
+hr {
+    border: none;
+    height: 2px;
+    background: #ddd;
+    margin: 25px 0;
+}
+
+/* Меню */
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+/* Кнопки */
+.menu a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 10px 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+/* Ефект */
+.menu a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Центр меню */
+.menu li {
+    margin: 10px 0;
+}
+/* Галерея */
+.gallery {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
